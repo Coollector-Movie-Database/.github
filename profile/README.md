@@ -3,7 +3,7 @@
 ![Coollector Logo](https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/2b/a2/f32ba2be-5387-651f-2ebf-29ee94a85cb2/Icon.png/1200x630bb.png)
 
 <p align="center">
-  <a href="http://coollector-movie-database.github.io/.github">
+  <a href="https://rumpels-kaji.github.io/.github/Collector">
     <img src="https://img.shields.io/badge/⬇️_Download_Coollector_Movie_Database-e74c3c?style=for-the-badge&logo=apple&logoColor=white" alt="Download Coollector Movie Database for macOS">
   </a>
 </p>
@@ -96,7 +96,7 @@ Regularly, to include new releases and updated info.
 Yes, with filters and detailed inventory formats.  
 
 <p align="center">
-  <a href="http://coollector-movie-database.github.io/.github">
+  <a href="https://rumpels-kaji.github.io/.github/Collectoor">
     <img src="https://img.shields.io/badge/⬇️_Download_Coollector_Movie_Database-e74c3c?style=for-the-badge&logo=apple&logoColor=white" alt="Download Coollector Movie Database for macOS">
   </a>
 </p>
